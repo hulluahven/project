@@ -3,11 +3,16 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-
+//   function test() {
+//   console.log('Hello, world!');
+//   let unusedVar = 1;
+// }
+//   console.log()
   return (
     <>
       <div className='flex justify-center'>
-        <a href="https://vite.dev" target="_blank">
+        
+        <a href="https://vite.dev" target='_blank'>
           <img src={viteLogo} className="logo" alt="Vite logo" />
         </a>
         <a href="https://react.dev" target="_blank">
